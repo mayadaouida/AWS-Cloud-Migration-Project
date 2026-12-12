@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DownloadDatabaseFiles",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::enterprise-aws-ansible-660097708436-eu-north-1/vprofile/db_backup.sql",
+        "arn:aws:s3:::enterprise-aws-ansible-660097708436-eu-north-1/vprofile/mariadb.sh"
+      ]
+    },
+    {
+      "Sid": "ReadDatabasePassword",
+      "Effect": "Allow",
+      "Action": "ssm:GetParameter",
+      "Resource": "arn:aws:ssm:eu-north-1:660097708436:parameter/vprofile/prod/db/password"
+    }
+  ]
+}

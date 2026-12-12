@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DownloadApplication",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::enterprise-aws-ansible-660097708436-eu-north-1/vprofile/vprofile-v2.war",
+        "arn:aws:s3:::enterprise-aws-ansible-660097708436-eu-north-1/vprofile/app.sh"
+      ]
+    },
+    {
+      "Sid": "ReadApplicationPasswords",
+      "Effect": "Allow",
+      "Action": "ssm:GetParameter",
+      "Resource": [
+        "arn:aws:ssm:eu-north-1:660097708436:parameter/vprofile/prod/db/password",
+        "arn:aws:ssm:eu-north-1:660097708436:parameter/vprofile/prod/rabbitmq/password"
+      ]
+    }
+  ]
+}

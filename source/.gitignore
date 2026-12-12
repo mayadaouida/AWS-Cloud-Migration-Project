@@ -1,0 +1,10 @@
+# Maven build output
+target/
+
+# Local backups
+*.bak
+
+# Local environment and secrets
+.env
+application-secrets.properties
+*.secret

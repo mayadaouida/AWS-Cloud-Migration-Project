@@ -1,0 +1,38 @@
+# Secrets and local credentials
+secrets/
+.env
+.env.*
+*.secret
+application-secrets.properties
+
+# Credential-bearing and backup configuration
+submission/source/userdata/application.properties
+*.bak
+
+# Database dumps and generated binaries
+*.sql
+*.war
+
+# Build output and nested Git metadata
+**/target/
+**/.git/
+
+# Local AWS environment and credentials
+network.env
+.aws/
+*.pem
+*.key
+
+# Local secrets
+secrets/
+
+# Local credential-bearing application configuration
+source/userdata/application.properties
+source/ansible/templates/application.j2
+
+# Exclude duplicate submission source tree
+submission/source/
+
+# Exclude legacy scripts containing local database credentials
+source/userdata/backend.sh
+source/userdata/mysql.sh
