@@ -323,3 +323,5 @@ This project demonstrates the deployment of a multi-tier Java application on AWS
 The VProfile application was successfully deployed using Apache Tomcat and exposed through an Nginx reverse proxy. Backend connectivity, private DNS resolution, security group restrictions, and application availability were configured and validated.
 
 The project provides practical experience in AWS infrastructure provisioning, Linux server administration, application deployment, cloud networking, and security configuration.
+
+> Note: The AWS resources were deleted after validation to avoid charges. See the screenshots for deployment evidence.
